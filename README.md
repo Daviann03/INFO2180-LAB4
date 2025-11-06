@@ -2,5 +2,5 @@
 
 
 
-This is LAb 4 for Davi-Ann Mills
+This is Lab 4 for Davi-Ann Mills
 
